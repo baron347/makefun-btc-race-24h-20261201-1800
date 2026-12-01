@@ -19,10 +19,11 @@ Measured on the frozen 24-hour dev window (1,440 bars, 2026-11-30 18:01Z to 2026
 
 | Metric | Value |
 | --- | --- |
-| Net PnL | _to fill after grade-local_ |
-| Trades | _to fill_ |
-| Max drawdown | _to fill_ |
-| Fees | _to fill_ |
+| Net PnL | +29.055602 USDC (+2.91%) |
+| Trades | 4 (win rate 0.50) |
+| Max drawdown | 2.23% |
+| Fees | 1.643729 USDC (net PnL at 2x fees: +27.412702 USDC) |
+| Guardrails | met (≥1 trade, drawdown ≤25%); L1 regrade reproduced byte for byte |
 
 ## Run it
 
